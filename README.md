@@ -1,0 +1,78 @@
+# Curso corto de programación básica con Python (+ introducción a Git)
+
+Curso introductorio de 10 sesiones de 2 horas cada una, desarrollado para la **Fundación FightPlus** como parte de su programa de desarrollo de capacidades deportivas y de ingeniería de alto nivel. Todo el material está en notebooks (`.ipynb`) para trabajarse en **Google Colab**, y se recomienda guardarlos en **Google Drive**.
+
+No se requiere instalar nada: solo una cuenta de Google para usar Colab.
+
+---
+
+## 📁 Contenido de esta carpeta
+
+Por cada sesión hay **dos notebooks**:
+
+- `sesionXX_<tema>.ipynb` → contenido teórico de la sesión, con explicaciones y ejemplos ejecutables.
+- `sesionXX_ejercicio.ipynb` → un ejercicio guiado y sencillo relacionado con el tema de esa sesión, con código para completar (marcado con `___`) y un reto extra opcional.
+
+| # | Notebook de teoría | Tema principal |
+|---|---|---|
+| 1 | `sesion01_intro_entorno.ipynb` | Introducción a Python, arquitectura básica de un computador, Google Colab, variables, operadores |
+| 2 | `sesion02_control_I.ipynb` | Condicionales (`if`/`elif`/`else`), bucle `while` |
+| 3 | `sesion03_control_II.ipynb` | Bucle `for`, `range()`, `break`/`continue`, bucles anidados |
+| 4 | `sesion04_estructuras_datos_I.ipynb` | Listas y tuplas |
+| 5 | `sesion05_estructuras_datos_II.ipynb` | Diccionarios, conjuntos (sets), comprensión de listas |
+| 6 | `sesion06_funciones_I.ipynb` | Funciones, parámetros, retorno, alcance de variables |
+| 7 | `sesion07_funciones_II.ipynb` | `*args`, `**kwargs`, funciones lambda, `map`/`filter` |
+| 8 | `sesion08_errores_archivos.ipynb` | Manejo de errores (`try`/`except`), archivos de texto y CSV |
+| 9 | `sesion09_git_elemental.ipynb` | Introducción a Git y GitHub (uso elemental) |
+| 10 | `sesion10_proyecto_final.ipynb` | Repaso general y proyecto final integrador |
+
+---
+
+## ▶️ Cómo usar los notebooks
+
+1. **Sube la carpeta completa a Google Drive** (por ejemplo, dentro de una carpeta llamada `curso_python`).
+2. Entra a [Google Colab](https://colab.research.google.com/).
+3. Abre un notebook desde `Archivo > Abrir cuaderno > Google Drive`, o haz doble clic sobre el archivo `.ipynb` en Drive y elige abrir con Google Colab.
+4. Ejecuta las celdas en orden, de arriba hacia abajo, con `Shift + Enter`.
+5. En la Sesión 1 se explica cómo montar Google Drive dentro de Colab, por si necesitas leer o guardar archivos directamente ahí.
+
+**Recomendación de flujo por sesión:**
+1. Abre y trabaja primero el notebook de teoría (`sesionXX_<tema>.ipynb`).
+2. Al final de cada uno hay ejercicios de práctica para resolver ahí mismo.
+3. Luego abre el notebook `sesionXX_ejercicio.ipynb` para reforzar con un ejercicio guiado adicional.
+
+---
+
+## 🧑‍🏫 Público objetivo
+
+Curso diseñado para participantes de la Fundación FightPlus, dentro de su línea de formación en capacidades deportivas y de ingeniería de alto nivel.
+
+---
+
+## ✅ Requisitos previos
+
+- Una cuenta de Google (para usar Colab y Drive).
+- Para la Sesión 9 (Git), es recomendable crear una cuenta gratuita en [GitHub](https://github.com) antes de la sesión.
+
+---
+
+## 🗂️ Estructura sugerida de carpetas en Drive
+
+```
+curso_python/
+├── sesion01_intro_entorno.ipynb
+├── sesion01_ejercicio.ipynb
+├── sesion02_control_I.ipynb
+├── sesion02_ejercicio.ipynb
+├── ...
+├── sesion10_proyecto_final.ipynb
+└── sesion10_ejercicio.ipynb
+```
+
+---
+
+## 📌 Notas
+
+- Los notebooks de teoría incluyen, al final, ejercicios de práctica sin solución para resolver en clase o como tarea.
+- Los notebooks de ejercicio tienen espacios marcados con `___` para completar, y un reto extra opcional al final.
+- La Sesión 9 usa comandos de Git anteponiendo `!` (por ejemplo `!git status`), que es la forma de ejecutar comandos de terminal dentro de una celda de Colab. Fuera de Colab (por ejemplo, en tu computador), estos mismos comandos se usan sin el `!`.
