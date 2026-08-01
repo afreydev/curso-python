@@ -1,4 +1,4 @@
-# Curso corto de programación básica con Python (+ introducción a Git)
+# Curso de programación básica con Python
 
 Curso introductorio de 10 sesiones de 2 horas cada una, desarrollado para la **Fundación FightPlus** como parte de su programa de desarrollo de capacidades deportivas y de ingeniería de alto nivel. Todo el material está en notebooks (`.ipynb`) para trabajarse en **Google Colab**, y se recomienda guardarlos en **Google Drive**.
 
