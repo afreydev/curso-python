@@ -8,14 +8,17 @@ No se requiere instalar nada: solo una cuenta de Google para usar Colab.
 
 ## 📁 Contenido de esta carpeta
 
-Por cada sesión hay **dos notebooks**:
+Por cada sesión (de la 1 a la 10) hay **dos notebooks**:
 
 - `sesionXX_<tema>.ipynb` → contenido teórico de la sesión, con explicaciones y ejemplos ejecutables.
 - `sesionXX_ejercicio.ipynb` → un ejercicio guiado y sencillo relacionado con el tema de esa sesión, con código para completar (marcado con `___`) y un reto extra opcional.
 
+La **Sesión 0** es una guía de preparación del entorno y no tiene notebook de ejercicio aparte.
+
 | # | Notebook de teoría | Tema principal |
 |---|---|---|
-| 1 | `sesion01_intro_entorno.ipynb` | Introducción a Python, arquitectura básica de un computador, Google Colab, variables, operadores |
+| 0 | `sesion00_colab_entorno.ipynb` | Guía de Google Colab: descargar los notebooks desde GitHub, subirlos a Drive, ejecutar celdas, montar Drive, tipos de datos básicos |
+| 1 | `sesion01_intro_entorno.ipynb` | Introducción a Python, arquitectura básica de un computador, variables, operadores, `input()` |
 | 2 | `sesion02_control_I.ipynb` | Condicionales (`if`/`elif`/`else`), bucle `while` |
 | 3 | `sesion03_control_II.ipynb` | Bucle `for`, `range()`, `break`/`continue`, bucles anidados |
 | 4 | `sesion04_estructuras_datos_I.ipynb` | Listas y tuplas |
@@ -30,11 +33,15 @@ Por cada sesión hay **dos notebooks**:
 
 ## ▶️ Cómo usar los notebooks
 
-1. **Sube la carpeta completa a Google Drive** (por ejemplo, dentro de una carpeta llamada `curso_python`).
-2. Entra a [Google Colab](https://colab.research.google.com/).
-3. Abre un notebook desde `Archivo > Abrir cuaderno > Google Drive`, o haz doble clic sobre el archivo `.ipynb` en Drive y elige abrir con Google Colab.
-4. Ejecuta las celdas en orden, de arriba hacia abajo, con `Shift + Enter`.
-5. En la Sesión 1 se explica cómo montar Google Drive dentro de Colab, por si necesitas leer o guardar archivos directamente ahí.
+👉 **Si es tu primera vez, empieza por `Sesiones/sesion00_colab_entorno.ipynb`**: ahí está el paso a paso completo (descargar desde GitHub, subir a Drive, abrir con Colab, ejecutar celdas y montar Drive). Resumen rápido:
+
+1. **Descarga el curso:** botón verde `<> Code` → `Download ZIP` en esta página de GitHub, y descomprime el archivo.
+2. **Sube la carpeta a Google Drive** (por ejemplo, dentro de una carpeta llamada `curso_python`).
+3. Entra a [Google Colab](https://colab.research.google.com/).
+4. Abre un notebook desde `Archivo > Abrir cuaderno > Google Drive`, o haz doble clic sobre el archivo `.ipynb` en Drive y elige abrir con Google Colab.
+5. Ejecuta las celdas en orden, de arriba hacia abajo, con `Shift + Enter`.
+
+> También puedes abrir los notebooks directamente desde GitHub con `Archivo > Abrir cuaderno > GitHub` y buscando `afreydev/curso-python`. En ese caso, usa enseguida `Archivo > Guardar una copia en Drive` para no perder tu trabajo.
 
 **Recomendación de flujo por sesión:**
 1. Abre y trabaja primero el notebook de teoría (`sesionXX_<tema>.ipynb`).
@@ -60,6 +67,7 @@ Curso diseñado para participantes de la Fundación FightPlus, dentro de su lín
 
 ```
 curso_python/
+├── sesion00_colab_entorno.ipynb
 ├── sesion01_intro_entorno.ipynb
 ├── sesion01_ejercicio.ipynb
 ├── sesion02_control_I.ipynb
